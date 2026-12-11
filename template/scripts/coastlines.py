@@ -4,7 +4,7 @@ Usage: python3 scripts/coastlines.py <ne_50m_land.geojson> <name> <west> <south>
 Example, the Mediterranean: python3 scripts/coastlines.py ne_50m_land.geojson mediterranean -- -10 29 42 47
 
 The film shows 2840 x 1740 units, so a region about 1.6 times as wide as it is high (in kilometers) is cut off the least.
-The drawn-film skill has the geojson file in its library/ folder.
+The frame-director skill has the geojson file in its library/ folder.
 """
 import argparse
 import json

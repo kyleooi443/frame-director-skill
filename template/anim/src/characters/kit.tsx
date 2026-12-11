@@ -4,7 +4,7 @@ import {Shirt} from './shirt';
 import {suit, type SuitColors} from './suit';
 
 // The wardrobe. A character is `face(...)` for the head plus one set of clothes: inSuit, inRobe, inUniform, inShirt or inDress (dress.tsx).
-// A main character deserves hair of their own: see references/characters.md of the drawn-film skill.
+// A main character deserves hair of their own: see references/characters.md of the frame-director skill.
 
 export type HairCut = 'part' | 'crop' | 'bald' | 'long';
 export type Hat = 'cap' | 'bowler' | 'straw' | 'skullcap';

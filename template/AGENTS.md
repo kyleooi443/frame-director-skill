@@ -1,6 +1,6 @@
 # {{TITLE}}
 
-A drawn history film: 2D ink characters in solid 3D sets, made in code with Remotion and three.js. Every AI agent reads this file first, then `PROGRESS.md` and `lessons.md`. The `drawn-film` skill has the stages and the guides.
+A drawn history film: 2D ink characters in solid 3D sets, made in code with Remotion and three.js. Every AI agent reads this file first, then `PROGRESS.md` and `lessons.md`. The `frame-director` skill has the stages and the guides.
 
 ## The film
 

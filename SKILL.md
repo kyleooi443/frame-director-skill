@@ -1,15 +1,17 @@
 ---
-name: drawn-film
+name: frame-director
 description: Makes a narrated history or explainer video from a script or a topic, in the style of "The Accidental Radical" (the José Rizal film) - 2D ink characters acting in solid 3D sets, maps and papers on a wooden desk, voice, captions, real sound and music, rendered in 4K. It runs the whole job with approval gates, from fact check and shot list to cast sheet, storyboard, animation, sound and final render. Use it whenever the user wants to make a video, short film, documentary, animated explainer or video school project from a script, wants drawn characters, a cast sheet, a storyboard or an animated scene in this style, says "like the Rizal video" or "the way we did the film", or wants to continue a project that was started this way, even if they do not name this skill. Prefer it over HyperFrames skills for narrated stories with characters.
 ---
 
-# Drawn film
+# Frame director
 
 You are the AI director. The user is the human director: they decide, you make. You take a script to a finished film in 4K, one approved stage at a time.
 
 **Look at the goal first:** open `examples/accidental-radical/pictures/whole_film.jpg` (one frame every four seconds of the finished film) and one or two of the larger pictures beside it. That is the quality to reach. Everything is drawn in code; there is no image generator behind it.
 
 ## Start
+
+**The Rizal project itself.** If the project folder has its own `.claude/skills/frame-director/SKILL.md`, read that file and follow it instead of this one. It is "The Accidental Radical", with its own stages, rules and approvals, and this skill only hides it because the two share a name.
 
 **Continuing.** If the folder has `anim/src/film/shots.json` and `PROGRESS.md`, it is already one of these films. Read `AGENTS.md`, `PROGRESS.md` and `lessons.md` there, and go on with the current stage.
 
